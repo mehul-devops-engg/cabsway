@@ -31,4 +31,15 @@ To adjust shared-cab pricing, vehicle model, or route, edit the constants at the
 * `CW_SHARE_ROUTE`
 
 ## Troubleshooting
-*(Keep Section 7 here)*
+Most issues trace back to one of:
+
+`js/api.js` — is `API_URL` the real deployed `/exec` link, not the
+placeholder?
+
+2. Did you **redeploy** (new version) after last editing `Code.js`?
+
+3. Hard-refresh (Ctrl+Shift+R) — browsers cache JS aggressively.
+
+4. Check the Apps Script **Executions** log (left sidebar in the Apps
+
+Script editor) for the exact error if a save/booking silently fails. this is read me of my project on github is this good
